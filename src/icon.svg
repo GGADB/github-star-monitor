@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd700"/>
+      <stop offset="100%" style="stop-color:#ffaa00"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d2ff"/>
+      <stop offset="100%" style="stop-color:#7b2ff7"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+  <!-- Star -->
+  <polygon points="128,40 148,96 208,96 160,130 178,188 128,154 78,188 96,130 48,96 108,96" fill="url(#star)" opacity="0.95"/>
+  <!-- Rising arrow -->
+  <path d="M60,200 L100,140 L140,165 L196,80" stroke="url(#arrow)" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arrow head -->
+  <polygon points="196,80 178,88 188,100" fill="#00d2ff"/>
+  <!-- Pulse dots -->
+  <circle cx="60" cy="200" r="5" fill="#00d2ff" opacity="0.8"/>
+  <circle cx="100" cy="140" r="4" fill="#4b6ef7" opacity="0.7"/>
+  <circle cx="140" cy="165" r="4" fill="#7b2ff7" opacity="0.7"/>
+  <circle cx="196" cy="80" r="5" fill="#00d2ff" opacity="0.9"/>
+</svg>

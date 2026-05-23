@@ -1,0 +1,10 @@
+{
+  "repos": [],
+  "thresholds": {
+    "daily": 50,
+    "weekly": 200,
+    "monthly": 500
+  },
+  "poll_interval_minutes": 60,
+  "github_token": ""
+}
